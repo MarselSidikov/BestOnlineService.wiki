@@ -61,16 +61,16 @@ Black
 6. Внутри web.xml описываем сервлеты и говорим, на какие запросы он должен реагировать (путь).
 7. Настраиваем tomcat в IDE:
 
-1. Run -> Edit Configurations -> + -> Tomcat Server -> Local
+8. Run -> Edit Configurations -> + -> Tomcat Server -> Local
  Name -> Tomcat
-2. Вкладка Deployment -> + -> Artifact -> Выбираем первый war-файл
-3. Возвращаемся во вкладку Server, чистим Before Launch, там же набираем RunMavenGoal, и пишем clean package
+9. Вкладка Deployment -> + -> Artifact -> Выбираем первый war-файл
+10. Возвращаемся во вкладку Server, чистим Before Launch, там же набираем RunMavenGoal, и пишем clean package
 
 Что имеем:
 
-1. При запуске приложения сначала произойдет сборка maven-ом (пункт 3)
-2. Запустится tomcat (пункт 1)
-3. На томкат задеплоится приложение (пункт 2)
+1. При запуске приложения сначала произойдет сборка maven-ом
+2. Запустится tomcat 
+3. На томкат задеплоится приложение
 4. Tomcat обычно запускается на порту 8080
 
 
