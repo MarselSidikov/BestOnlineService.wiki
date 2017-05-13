@@ -80,7 +80,7 @@ Black
 
 ## Без JSP
 
-
+`
 PrintWriter writer = response.getWriter();
         writer.print("<table>");
         List<User> users = usersDao.findUsersByAge(24);
@@ -92,7 +92,7 @@ PrintWriter writer = response.getWriter();
             writer.print("</tr>");
         }
         writer.print("</table>");
-
+`
 То есть нам приходится печатать HTML-код и выводить через Writer
 
 
