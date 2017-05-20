@@ -78,21 +78,11 @@ Black
 * JSP - Java Servlet Pages. Придумали для разделения логики сервлета от логики отображении информации. По сути дела JSP-файл, это HTML + JavaCode
 * Jasper - одно из ядер Tomcat-а (томкат состоит из Catalina(сервлеты) и Jasper(jsp)). Jasper на вход принимает jsp страницу и преобразует в Java-сервлет
 
-## Без JSP
+## Несколько сервлетов
 
-`
-PrintWriter writer = response.getWriter();
-        writer.print("<table>");
-        List<User> users = usersDao.findUsersByAge(24);
-        for (int i = 0; i < users.size(); i++) {
-            writer.print("<tr>");
-            writer.print("<td>" + users.get(i).getId() + "</td>");
-            writer.print("<td>" + users.get(i).getName() + "</td>");
-            writer.print("<td>" + users.get(i).getAge() + "</td>");
-            writer.print("</tr>");
-        }
-        writer.print("</table>");
-`
-То есть нам приходится печатать HTML-код и выводить через Writer
+* Один сервлет отвечает за один url
+* Соответствие между url и сервлетом задается в web.xml
+
+
 
 
