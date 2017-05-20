@@ -118,3 +118,8 @@ public class AppConfig {
 ```
 
 Мы не можем пометить DriverManagerDataSource как @Component, поэтому создали для него фабричный метод.
+
+* Доразобрать
+1. Qualifier
+2. Профили в SpringConfig
+3. Совмещение конфигураций
